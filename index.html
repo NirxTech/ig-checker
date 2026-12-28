@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <title>follback | Instagram Follower Analyzer</title>
+    <meta
+      name="description"
+      content="follback adalah Instagram Follower Analyzer berbasis browser. Cek siapa yang tidak follback, akun mutual, dan followers yang belum kamu follback dari file ekspor JSON resmi tanpa login."
+    />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F8FC" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1724" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://follback.pages.dev/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="follback" />
+    <meta property="og:url" content="https://follback.pages.dev/" />
+    <meta property="og:title" content="follback | Instagram Follower Analyzer" />
+    <meta
+      property="og:description"
+      content="Analisis hubungan followers dan following Instagram dari file ekspor JSON resmi. Tanpa login, tanpa server, data tetap di perangkatmu."
+    />
+    <meta property="og:image" content="https://follback.pages.dev/og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="follback | Instagram Follower Analyzer" />
+    <meta
+      name="twitter:description"
+      content="Cek siapa yang tidak follback di Instagram secara lokal di browser dari file ekspor JSON resmi."
+    />
+    <meta name="twitter:image" content="https://follback.pages.dev/og-image.svg" />
+
+    <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ig-checker-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'dark' || saved === 'light' ? saved : prefersDark ? 'dark' : 'light';
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F7F8FC" />
+  <rect x="56" y="56" width="1088" height="518" rx="28" fill="#FFFFFF" stroke="#E1E7F0" stroke-width="2" />
+  <g transform="translate(116 116) scale(0.95)">
+    <path fill="#3157D5" d="M18 82V28Q18 16 30 16H84L69 32H35V46H62L48 62H35V82Z" />
+    <path fill="#A8C8FF" d="M70 46H92L77 62H55Z" />
+  </g>
+  <text x="232" y="176" fill="#182233" font-family="DM Sans, sans-serif" font-size="56" font-weight="700">follback</text>
+  <text x="234" y="210" fill="#526077" font-family="DM Sans, sans-serif" font-size="22" font-weight="500">Instagram Follower Analyzer</text>
+  <text x="120" y="330" fill="#182233" font-family="DM Sans, sans-serif" font-size="60" font-weight="700">Siapa yang ngga follback?</text>
+  <text x="120" y="392" fill="#526077" font-family="DM Sans, sans-serif" font-size="26" font-weight="400">Analisis file ekspor JSON resmi Instagram langsung di browsermu.</text>
+  <rect x="120" y="458" width="290" height="48" rx="12" fill="#3157D5" />
+  <text x="150" y="489" fill="#FFFFFF" font-family="DM Sans, sans-serif" font-size="20" font-weight="600">100% Lokal di Perangkat</text>
+  <rect x="430" y="458" width="218" height="48" rx="12" fill="#EBF2FF" />
+  <text x="462" y="489" fill="#2748B5" font-family="DM Sans, sans-serif" font-size="20" font-weight="600">Export CSV &amp; TXT</text>
+</svg>
